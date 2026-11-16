@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<person>
+    <firstname>Joes</firstname>
+    <lastname>Marini</lastname>
+    <home>New York</home>
+    <skill name="JavaScript"/>
+    <skill name="python"/>
+    <skill name="c#"/>
+    <skill name="HTML"/>
+</person>
